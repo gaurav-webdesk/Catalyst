@@ -34,6 +34,10 @@ export const HeaderLinksFragment = graphql(`
     categoryTree {
       name
       path
+      image {
+        url(width: 800, lossy: true)
+        altText
+      }
       children {
         name
         path

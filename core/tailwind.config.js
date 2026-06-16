@@ -140,6 +140,8 @@ const config = {
             fontVariationSettings: 'var(--font-variation-settings-mono)',
           },
         ],
+        barlow: ['var(--font-barlow)', 'sans-serif'],
+        'barlow-condensed': ['var(--font-barlow-condensed)', 'sans-serif'],
       },
       fontSize: {
         xs: 'var(--font-size-xs, 0.75rem)',

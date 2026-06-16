@@ -1,8 +1,8 @@
 import { setRequestLocale } from 'next-intl/server';
 import { PropsWithChildren } from 'react';
 
-import { Footer } from '~/components/footer';
-import { Header } from '~/components/header';
+import { CarbriteFooter } from '~/components/carbrite-footer';
+import { CarbriteHeader } from '~/components/carbrite-header';
 
 interface Props extends PropsWithChildren {
   params: Promise<{ locale: string }>;
@@ -15,11 +15,11 @@ export default async function DefaultLayout({ params, children }: Props) {
 
   return (
     <>
-      <Header />
+      <CarbriteHeader />
 
       <main>{children}</main>
 
-      <Footer />
+      <CarbriteFooter />
     </>
   );
 }
