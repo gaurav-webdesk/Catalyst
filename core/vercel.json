@@ -1,4 +1,4 @@
 {
-  "installCommand": "pnpm install",
-  "buildCommand": "pnpm dlx next build"
+  "installCommand": "cd .. && pnpm install",
+  "buildCommand": "pnpm build"
 }
